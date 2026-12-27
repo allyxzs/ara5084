@@ -1,0 +1,33 @@
+{
+ "n": 5084,
+ "name": "Ink Techniques Curator",
+ "function": "ink techniques curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffd670",
+ "layout": "panel",
+ "port": 50840,
+ "defaults": [
+  42.0,
+  10.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  31.5,
+  4.5,
+  24.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (inked pages)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M78 16 q10 26-6 44 l-30 34 q-6 6-12 2 q-4-6 2-12 l34-30 q18-16 12-38 Z\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"36\" cy=\"88\" r=\"5\" fill=\"#ffd670\"/><path d=\"M22 104 q20-8 40 0\" fill=\"none\" stroke=\"#ffd670\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
